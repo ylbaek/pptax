@@ -1,0 +1,55 @@
+# Python
+__pycache__/
+*.pyc
+*.pyo
+.env
+*.egg-info/
+
+# Node
+node_modules/
+.next/
+.cache/
+
+# 로컬 임시/테스트 파일
+web/backend/tmp/
+review/
+test_*.pptx
+test_*.json
+
+# 폰트 (배포 불필요, 용량 큼)
+font/
+
+# catalog 테스트 산출물
+catalog/*.pptx
+catalog/*_previews/
+catalog/*_preview/
+catalog/previews/
+catalog/previews_v*/
+catalog/check_*/
+catalog/*_v*.json
+catalog/b2c_light_review.json
+catalog/mapping_*.json
+catalog/ai_class_input.txt
+catalog/sample/
+catalog/claude_code_input.txt
+
+# 이전 버전 프로젝트
+pre_AI_Hackathon/
+
+# Claude 내부 파일
+.claude/
+
+# 문서/기타
+docs/
+sample/
+test_output/
+
+# catalog 추가 테스트 파일
+catalog/test_previews*/
+catalog/tokens_*.json
+catalog/samsung_ot_review.json
+catalog/sample_output.json
+
+# OS
+.DS_Store
+Thumbs.db

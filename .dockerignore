@@ -1,0 +1,13 @@
+font/
+web/backend/tmp/
+web/frontend/
+web/frontend/node_modules/
+web/frontend/.next/
+review/
+test_*.pptx
+test_*.json
+catalog/slide_reviewer.py
+**/__pycache__/
+**/*.pyc
+.git/
+*.md
